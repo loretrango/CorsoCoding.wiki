@@ -1,6 +1,3 @@
-```print("ciao")`
-`print("fine")```
-
 # 1. Programmare
 
 Definizione: La programmazione è l'arte di far eseguire al computer una sequenza di istruzioni per risolvere un problema o svolgere una funzione.
@@ -69,7 +66,9 @@ Condizioni (if):
 Controlla se una condizione è vera o falsa, permettendo al programma di prendere decisioni.
 
 Struttura di base:
-`if condizione:
+
+```
+if condizione:
 
     # codice da eseguire se vero
 
@@ -79,19 +78,22 @@ elif altra_condizione:
 
 else:
 
-    # codice da eseguire in ogni altro caso`
+    # codice da eseguire in ogni altro caso
+```
 
 
 Cicli:
-
+```
 For: ripete un’istruzione per un numero definito di volte. Es.:
 
 for i in range(5):
 
     print(i)
+```
+
 
 While: ripete le istruzioni finché una condizione è vera. Es.:
-
+```
 a = 0
 
 while a < 5:
@@ -99,7 +101,7 @@ while a < 5:
     print(a)
 
     a += 1
-
+```
 # 5. Input e Output
 Output con print():
 
@@ -143,7 +145,7 @@ Metodo per trovare il massimo comune divisore (MCD) tra due numeri.
 Procedura: sottrarre il numero minore dal maggiore ripetutamente finché i numeri non sono uguali (quello sarà l’MCD).
 
 Applicazione in Python:
-
+```
 a = 72
 
 b = 40
@@ -159,4 +161,4 @@ while a != b:
         b -= a
 
 print("MCD =", a)
-
+```
