@@ -1,3 +1,6 @@
+`print("ciao")`
+`print("fine")`
+
 # 1. Programmare
 
 Definizione: La programmazione è l'arte di far eseguire al computer una sequenza di istruzioni per risolvere un problema o svolgere una funzione.
