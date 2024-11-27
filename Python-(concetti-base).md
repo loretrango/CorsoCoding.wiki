@@ -66,7 +66,7 @@ Condizioni (if):
 Controlla se una condizione è vera o falsa, permettendo al programma di prendere decisioni.
 
 Struttura di base:
-
+`
 if condizione:
 
     # codice da eseguire se vero
@@ -78,6 +78,8 @@ elif altra_condizione:
 else:
 
     # codice da eseguire in ogni altro caso
+`
+
 
 Cicli:
 
