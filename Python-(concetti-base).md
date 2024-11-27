@@ -1,5 +1,5 @@
-\\\print("ciao")`
-`print("fine")\\\
+```print("ciao")`
+`print("fine")```
 
 # 1. Programmare
 
